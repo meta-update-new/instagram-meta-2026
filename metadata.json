@@ -1,0 +1,6 @@
+{
+  "name": "InstaClone",
+  "description": "A high-fidelity Instagram clone with Supabase authentication and PostgreSQL database integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
